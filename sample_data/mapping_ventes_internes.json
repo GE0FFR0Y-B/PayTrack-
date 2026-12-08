@@ -1,0 +1,18 @@
+{
+  "mapping": {
+    "external_id": "reference",
+    "occurred_at": "date",
+    "amount": "montant",
+    "currency": "devise",
+    "type": "type",
+    "status": "statut",
+    "fee": "frais",
+    "counterparty": "client"
+  },
+  "date_format": "iso",
+  "timezone": "Africa/Porto-Novo",
+  "decimal_separator": ".",
+  "defaults": {
+    "currency": "XOF"
+  }
+}

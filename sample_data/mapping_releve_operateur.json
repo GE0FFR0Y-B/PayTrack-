@@ -1,0 +1,18 @@
+{
+  "mapping": {
+    "external_id": "Transaction ID",
+    "occurred_at": "Date et heure",
+    "amount": "Montant",
+    "currency": "Devise",
+    "type": "Type",
+    "status": "Statut",
+    "fee": "Frais",
+    "counterparty": "MSISDN"
+  },
+  "date_format": "dmy",
+  "timezone": "Africa/Porto-Novo",
+  "decimal_separator": ",",
+  "defaults": {
+    "currency": "XOF"
+  }
+}
